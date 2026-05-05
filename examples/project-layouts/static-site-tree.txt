@@ -1,0 +1,12 @@
+static-site/
+|-- README.md
+|-- index.html
+|-- styles.css
+|-- script.js
+|-- assets/
+|   |-- screenshots/
+|   `-- social-preview.svg
+`-- .github/
+    `-- workflows/
+        `-- deploy-pages.yml
+

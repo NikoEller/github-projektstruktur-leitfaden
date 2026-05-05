@@ -1,0 +1,17 @@
+library/
+|-- README.md
+|-- LICENSE
+|-- CHANGELOG.md
+|-- src/
+|   `-- index.js
+|-- tests/
+|   `-- index.test.js
+|-- examples/
+|   `-- basic-usage.js
+|-- docs/
+|   |-- api.md
+|   `-- setup.md
+`-- .github/
+    |-- workflows/
+    `-- PULL_REQUEST_TEMPLATE.md
+

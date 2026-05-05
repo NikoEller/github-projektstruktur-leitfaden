@@ -1,0 +1,18 @@
+full-stack-app/
+|-- README.md
+|-- LICENSE
+|-- .env.example
+|-- frontend/
+|   |-- src/
+|   `-- public/
+|-- backend/
+|   |-- src/
+|   `-- tests/
+|-- docs/
+|   |-- architecture.md
+|   `-- deployment.md
+|-- assets/
+|   `-- screenshots/
+`-- .github/
+    `-- workflows/
+
