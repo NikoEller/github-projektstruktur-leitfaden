@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" viewBox="0 0 920 540" role="img" aria-label="GitHub Pages Deployment">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#a8b3c2"/>
+    </marker>
+    <style>
+      .bg { fill: #0a0d12; }
+      .panel { fill: #171d25; stroke: rgba(171,185,202,.24); }
+      .title { font: 800 25px "Segoe UI", Arial, sans-serif; fill: #eef3f8; }
+      .label { font: 800 20px "Segoe UI", Arial, sans-serif; fill: #eef3f8; }
+      .small { font: 15px "Segoe UI", Arial, sans-serif; fill: #a8b3c2; }
+      .mono { font: 16px "SFMono-Regular", Consolas, monospace; fill: #dbe7f3; }
+      .line { stroke: #a8b3c2; stroke-opacity: .55; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect class="bg" width="920" height="540" rx="10"/>
+  <path d="M0 90H920M0 180H920M0 270H920M0 360H920M0 450H920M153 0V540M306 0V540M459 0V540M612 0V540M765 0V540" stroke="#ffffff" stroke-opacity="0.045"/>
+  <text x="46" y="58" class="title">GitHub Pages Deployment</text>
+  <g transform="translate(46 132)">
+    <rect class="panel" width="180" height="128" rx="10"/>
+    <rect x="20" y="20" width="54" height="42" rx="8" fill="#52c7e8"/>
+    <text x="20" y="88" class="label">Dateien</text>
+    <text x="20" y="112" class="small">HTML, CSS, Assets</text>
+  </g>
+  <path class="line" d="M226 196H320"/>
+  <g transform="translate(320 132)">
+    <rect class="panel" width="200" height="128" rx="10"/>
+    <rect x="20" y="20" width="70" height="42" rx="8" fill="#66d19e"/>
+    <text x="20" y="88" class="label">Git Commit</text>
+    <text x="20" y="112" class="small">Aenderungen sichern</text>
+  </g>
+  <path class="line" d="M520 196H614"/>
+  <g transform="translate(614 132)">
+    <rect class="panel" width="260" height="128" rx="10"/>
+    <rect x="20" y="20" width="92" height="42" rx="8" fill="#f0b75a"/>
+    <text x="20" y="88" class="label">GitHub Actions</text>
+    <text x="20" y="112" class="small">Artifact bauen und deployen</text>
+  </g>
+  <path class="line" d="M744 260V332"/>
+  <g transform="translate(190 332)">
+    <rect class="panel" width="540" height="132" rx="10"/>
+    <text x="28" y="44" class="label">Live-Seite</text>
+    <text x="28" y="78" class="mono">https://USERNAME.github.io/REPOSITORY/</text>
+    <text x="28" y="108" class="small">README, Docs und Projektseite verlinken sich gegenseitig.</text>
+  </g>
+  <path class="line" d="M614 398H520"/>
+  <g transform="translate(46 332)">
+    <rect class="panel" width="116" height="132" rx="10"/>
+    <text x="22" y="50" class="label">Pages</text>
+    <text x="22" y="78" class="small">Settings</text>
+    <text x="22" y="102" class="small">Source</text>
+  </g>
+</svg>
+

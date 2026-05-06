@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" viewBox="0 0 920 540" role="img" aria-label="GitHub Workflow">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#a8b3c2"/>
+    </marker>
+    <style>
+      .bg { fill: #0a0d12; }
+      .node { fill: #171d25; stroke: rgba(171,185,202,.24); }
+      .title { font: 800 25px "Segoe UI", Arial, sans-serif; fill: #eef3f8; }
+      .label { font: 800 19px "Segoe UI", Arial, sans-serif; fill: #eef3f8; }
+      .small { font: 15px "Segoe UI", Arial, sans-serif; fill: #a8b3c2; }
+      .num { font: 900 18px "Segoe UI", Arial, sans-serif; fill: #071014; }
+      .line { stroke: #a8b3c2; stroke-opacity: .55; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect class="bg" width="920" height="540" rx="10"/>
+  <path d="M0 90H920M0 180H920M0 270H920M0 360H920M0 450H920M153 0V540M306 0V540M459 0V540M612 0V540M765 0V540" stroke="#ffffff" stroke-opacity="0.045"/>
+  <text x="46" y="58" class="title">Workflow fuer ein sauberes GitHub-Projekt</text>
+  <path class="line" d="M178 168H292"/>
+  <path class="line" d="M408 168H522"/>
+  <path class="line" d="M638 168H752"/>
+  <path class="line" d="M806 222C806 315 690 356 590 356"/>
+  <path class="line" d="M330 356C242 356 116 318 116 222"/>
+  <g transform="translate(48 110)">
+    <rect class="node" width="130" height="112" rx="10"/>
+    <circle cx="30" cy="30" r="17" fill="#52c7e8"/>
+    <text x="30" y="36" text-anchor="middle" class="num">1</text>
+    <text x="24" y="72" class="label">Issue</text>
+    <text x="24" y="96" class="small">Idee klaeren</text>
+  </g>
+  <g transform="translate(292 110)">
+    <rect class="node" width="130" height="112" rx="10"/>
+    <circle cx="30" cy="30" r="17" fill="#66d19e"/>
+    <text x="30" y="36" text-anchor="middle" class="num">2</text>
+    <text x="24" y="72" class="label">Branch</text>
+    <text x="24" y="96" class="small">Getrennt bauen</text>
+  </g>
+  <g transform="translate(522 110)">
+    <rect class="node" width="130" height="112" rx="10"/>
+    <circle cx="30" cy="30" r="17" fill="#f0b75a"/>
+    <text x="30" y="36" text-anchor="middle" class="num">3</text>
+    <text x="24" y="72" class="label">Commit</text>
+    <text x="24" y="96" class="small">Fortschritt sichern</text>
+  </g>
+  <g transform="translate(752 110)">
+    <rect class="node" width="130" height="112" rx="10"/>
+    <circle cx="30" cy="30" r="17" fill="#a78bfa"/>
+    <text x="30" y="36" text-anchor="middle" class="num">4</text>
+    <text x="24" y="72" class="label">Pull Request</text>
+    <text x="24" y="96" class="small">Pruefen</text>
+  </g>
+  <g transform="translate(330 300)">
+    <rect class="node" width="260" height="112" rx="10"/>
+    <circle cx="34" cy="30" r="17" fill="#ff7a6b"/>
+    <text x="34" y="36" text-anchor="middle" class="num">5</text>
+    <text x="62" y="38" class="label">Merge + Release + Pages</text>
+    <text x="34" y="78" class="small">Stabilen Stand zusammenfuehren und sichtbar machen.</text>
+  </g>
+</svg>
+

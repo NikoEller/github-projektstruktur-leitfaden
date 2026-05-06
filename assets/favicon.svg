@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="GH">
+  <rect width="64" height="64" rx="12" fill="#111820"/>
+  <path d="M14 20h36v8H14zM14 32h24v8H14zM14 44h32v6H14z" fill="#52c7e8"/>
+  <path d="M42 32h8v8h-8z" fill="#66d19e"/>
+</svg>
+

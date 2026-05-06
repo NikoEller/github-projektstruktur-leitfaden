@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="GitHub Projektstruktur Leitfaden">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0d0f12"/>
+      <stop offset="0.5" stop-color="#171d25"/>
+      <stop offset="1" stop-color="#101721"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#52c7e8"/>
+      <stop offset="1" stop-color="#66d19e"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000000" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <path d="M0 120H1280M0 240H1280M0 360H1280M0 480H1280M160 0V640M320 0V640M480 0V640M640 0V640M800 0V640M960 0V640M1120 0V640" stroke="#ffffff" stroke-opacity="0.05"/>
+  <rect x="72" y="70" width="1136" height="500" rx="18" fill="#171d25" stroke="#abb9ca" stroke-opacity="0.18" filter="url(#shadow)"/>
+  <rect x="108" y="110" width="86" height="58" rx="10" fill="url(#accent)"/>
+  <text x="151" y="148" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="25" fill="#071014">GH</text>
+  <text x="108" y="235" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="64" fill="#eef3f8">GitHub Projektstruktur</text>
+  <text x="108" y="305" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="64" fill="#eef3f8">Leitfaden</text>
+  <text x="112" y="364" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#a8b3c2">Struktur, Git-Befehle, README, Workflow und GitHub Pages.</text>
+  <g transform="translate(750 126)">
+    <rect width="330" height="62" rx="10" fill="#0a0d12" stroke="#52c7e8" stroke-opacity="0.36"/>
+    <text x="28" y="40" font-family="SFMono-Regular, Consolas, monospace" font-size="22" fill="#52c7e8">README.md</text>
+    <path d="M165 62v36" stroke="#abb9ca" stroke-opacity="0.35" stroke-width="3"/>
+    <g transform="translate(-92 100)">
+      <rect width="150" height="54" rx="9" fill="#101721" stroke="#abb9ca" stroke-opacity="0.22"/>
+      <text x="75" y="35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#eef3f8">src/</text>
+    </g>
+    <g transform="translate(90 100)">
+      <rect width="150" height="54" rx="9" fill="#101721" stroke="#abb9ca" stroke-opacity="0.22"/>
+      <text x="75" y="35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#eef3f8">docs/</text>
+    </g>
+    <g transform="translate(272 100)">
+      <rect width="150" height="54" rx="9" fill="#101721" stroke="#abb9ca" stroke-opacity="0.22"/>
+      <text x="75" y="35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#eef3f8">assets/</text>
+    </g>
+    <path d="M165 98H-17M165 98H165M165 98H347" stroke="#abb9ca" stroke-opacity="0.35" stroke-width="3"/>
+    <g transform="translate(-92 190)">
+      <rect width="150" height="54" rx="9" fill="#111820" stroke="#66d19e" stroke-opacity="0.48"/>
+      <text x="75" y="35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#eef3f8">tests/</text>
+    </g>
+    <g transform="translate(90 190)">
+      <rect width="150" height="54" rx="9" fill="#111820" stroke="#f0b75a" stroke-opacity="0.48"/>
+      <text x="75" y="35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#eef3f8">.github/</text>
+    </g>
+    <g transform="translate(272 190)">
+      <rect width="150" height="54" rx="9" fill="#111820" stroke="#a78bfa" stroke-opacity="0.48"/>
+      <text x="75" y="35" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#eef3f8">pages</text>
+    </g>
+  </g>
+  <g transform="translate(108 462)">
+    <rect width="158" height="48" rx="8" fill="#52c7e8"/>
+    <text x="79" y="31" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="17" fill="#071014">Struktur</text>
+    <rect x="174" width="168" height="48" rx="8" fill="#66d19e"/>
+    <text x="258" y="31" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="17" fill="#071014">Git-Befehle</text>
+    <rect x="358" width="160" height="48" rx="8" fill="#f0b75a"/>
+    <text x="438" y="31" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="17" fill="#071014">Pages</text>
+  </g>
+</svg>
+

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="620" viewBox="0 0 920 620" role="img" aria-label="Repository-Struktur">
+  <defs>
+    <linearGradient id="root" x1="0" x2="1">
+      <stop offset="0" stop-color="#52c7e8"/>
+      <stop offset="1" stop-color="#66d19e"/>
+    </linearGradient>
+    <style>
+      .bg { fill: #0a0d12; }
+      .panel { fill: #171d25; stroke: rgba(171,185,202,.22); }
+      .box { fill: #111820; stroke: rgba(171,185,202,.22); }
+      .line { stroke: rgba(171,185,202,.32); stroke-width: 3; fill: none; }
+      .title { font: 800 28px "Segoe UI", Arial, sans-serif; fill: #eef3f8; }
+      .label { font: 800 19px "Segoe UI", Arial, sans-serif; fill: #eef3f8; }
+      .small { font: 15px "Segoe UI", Arial, sans-serif; fill: #a8b3c2; }
+      .mono { font: 16px "SFMono-Regular", Consolas, monospace; fill: #dbe7f3; }
+    </style>
+  </defs>
+  <rect class="bg" width="920" height="620" rx="10"/>
+  <path d="M0 80H920M0 160H920M0 240H920M0 320H920M0 400H920M0 480H920M0 560H920M115 0V620M230 0V620M345 0V620M460 0V620M575 0V620M690 0V620M805 0V620" stroke="#ffffff" stroke-opacity="0.045"/>
+  <text x="48" y="62" class="title">Saubere Repository-Struktur</text>
+  <rect x="292" y="92" width="336" height="70" rx="10" fill="url(#root)"/>
+  <text x="460" y="135" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="900" fill="#071014">README.md als Eingang</text>
+  <path class="line" d="M460 162V220"/>
+  <path class="line" d="M118 220H802"/>
+  <path class="line" d="M118 220V265M232 220V265M346 220V265M460 220V265M574 220V265M688 220V265M802 220V265"/>
+  <g transform="translate(48 265)">
+    <rect class="box" width="140" height="86" rx="8"/>
+    <text x="70" y="36" text-anchor="middle" class="label">src/</text>
+    <text x="70" y="62" text-anchor="middle" class="small">Quellcode</text>
+  </g>
+  <g transform="translate(162 265)">
+    <rect class="box" width="140" height="86" rx="8"/>
+    <text x="70" y="36" text-anchor="middle" class="label">tests/</text>
+    <text x="70" y="62" text-anchor="middle" class="small">Pruefung</text>
+  </g>
+  <g transform="translate(276 265)">
+    <rect class="box" width="140" height="86" rx="8"/>
+    <text x="70" y="36" text-anchor="middle" class="label">docs/</text>
+    <text x="70" y="62" text-anchor="middle" class="small">Details</text>
+  </g>
+  <g transform="translate(390 265)">
+    <rect class="box" width="140" height="86" rx="8"/>
+    <text x="70" y="36" text-anchor="middle" class="label">assets/</text>
+    <text x="70" y="62" text-anchor="middle" class="small">Medien</text>
+  </g>
+  <g transform="translate(504 265)">
+    <rect class="box" width="140" height="86" rx="8"/>
+    <text x="70" y="36" text-anchor="middle" class="label">examples/</text>
+    <text x="70" y="62" text-anchor="middle" class="small">Nutzung</text>
+  </g>
+  <g transform="translate(618 265)">
+    <rect class="box" width="140" height="86" rx="8"/>
+    <text x="70" y="36" text-anchor="middle" class="label">scripts/</text>
+    <text x="70" y="62" text-anchor="middle" class="small">Automation</text>
+  </g>
+  <g transform="translate(732 265)">
+    <rect class="box" width="140" height="86" rx="8"/>
+    <text x="70" y="36" text-anchor="middle" class="label">.github/</text>
+    <text x="70" y="62" text-anchor="middle" class="small">Workflows</text>
+  </g>
+  <rect x="48" y="400" width="824" height="156" rx="10" class="panel"/>
+  <text x="80" y="442" class="label">Root bleibt klein</text>
+  <text x="80" y="478" class="mono">README.md  LICENSE  .gitignore  index.html</text>
+  <text x="80" y="516" class="small">Alles Weitere bekommt einen klaren Ort: Code, Tests, Docs, Assets, Beispiele und GitHub-Konfiguration.</text>
+</svg>
+
