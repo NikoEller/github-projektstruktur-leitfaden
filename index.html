@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Projektstruktur Leitfaden</title>
+  <meta name="description" content="Deutschsprachiger Leitfaden fuer schoene GitHub-Repositories, Git-Befehle, Projektstruktur, README-Aufbau und GitHub Pages.">
+  <meta name="author" content="Niko Eller">
+  <meta property="og:title" content="GitHub Projektstruktur Leitfaden">
+  <meta property="og:description" content="Struktur, Git-Befehle, GitHub Pages und Dokumentation fuer professionelle Programmierprojekte.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="./assets/social-preview.svg">
+  <meta property="og:locale" content="de_DE">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GitHub Projektstruktur Leitfaden">
+  <meta name="twitter:description" content="Ein praktisches Nachschlagewerk fuer saubere GitHub-Projekte.">
+  <meta name="twitter:image" content="./assets/social-preview.svg">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="./index.html" aria-label="Startseite">
+        <span class="brand-mark">GH</span>
+        <span class="brand-text">Projektstruktur</span>
+      </a>
+      <nav class="nav-links" aria-label="Hauptnavigation">
+        <a href="#struktur">Struktur</a>
+        <a href="#befehle">Befehle</a>
+        <a href="#pages">Pages</a>
+        <a href="#docs">Docs</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">GitHub sauber erklaert</p>
+          <h1>Ein Repository, das spaeter noch Sinn ergibt.</h1>
+          <p class="lead">
+            Dieser Leitfaden zeigt, wie ein Programmierprojekt auf GitHub aufgebaut,
+            dokumentiert, versioniert und mit GitHub Pages praesentiert wird.
+          </p>
+          <div class="hero-actions" aria-label="Schnellzugriff">
+            <a class="button primary" href="./README.md" data-repo-path="README.md">README ansehen</a>
+            <a class="button secondary" href="./docs/02-git-befehle.md" data-repo-path="docs/02-git-befehle.md">Git-Befehle</a>
+          </div>
+        </div>
+
+        <aside class="editor-window" aria-label="Repository-Konfiguration als Codefenster">
+          <div class="editor-topbar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="editor-file">repository.plan</span>
+          </div>
+          <pre class="editor-code"><code><span class="line-comment"># projektprofil</span>
+name        = <span class="string">"schoenes-github-projekt"</span>
+structure   = <span class="string">"src + docs + assets + tests"</span>
+workflow    = <span class="string">"branch -> commit -> pr -> pages"</span>
+docs        = <span class="keyword">required</span>
+pages       = <span class="keyword">enabled</span></code></pre>
+        </aside>
+      </div>
+    </section>
+
+    <section class="stats-strip" aria-label="Projektkennzahlen">
+      <article class="stat-card">
+        <strong>6 Kapitel</strong>
+        <span>Von Struktur bis Pages</span>
+      </article>
+      <article class="stat-card">
+        <strong>50+ Befehle</strong>
+        <span>Mit Erklaerung und Einsatzfall</span>
+      </article>
+      <article class="stat-card">
+        <strong>3 Grafiken</strong>
+        <span>Struktur, Workflow und Deployment</span>
+      </article>
+      <article class="stat-card">
+        <strong>Vorlagen</strong>
+        <span>README, Contributing und GitHub</span>
+      </article>
+    </section>
+
+    <section class="section intro">
+      <div class="section-heading">
+        <p class="kicker">Warum Struktur?</p>
+        <h2>GitHub ist nicht nur Speicherplatz fuer Code.</h2>
+      </div>
+      <div class="grid three">
+        <article class="info-card">
+          <h3>Schneller Einstieg</h3>
+          <p>Besucher sehen sofort, was das Projekt macht, wie man es startet und welche Dateien wichtig sind.</p>
+        </article>
+        <article class="info-card">
+          <h3>Bessere Pflege</h3>
+          <p>Docs, Tests, Assets und Code liegen an klaren Orten. Das macht spaetere Aenderungen ruhiger.</p>
+        </article>
+        <article class="info-card">
+          <h3>Starke Praesentation</h3>
+          <p>README, Screenshots, GitHub Pages und Releases machen aus Code ein nachvollziehbares Projekt.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split" id="struktur">
+      <div class="section-heading">
+        <p class="kicker">Repository-Aufbau</p>
+        <h2>Die wichtigsten Bereiche eines Projekts.</h2>
+      </div>
+      <div class="split-layout">
+        <div class="diagram-panel">
+          <img src="./assets/repo-structure.svg" alt="Grafische Darstellung einer sauberen Repository-Struktur">
+        </div>
+        <div class="text-panel">
+          <p>
+            Der Root bleibt der Eingang. Alles, was viele Dateien erzeugt, bekommt einen eigenen Ordner.
+            Dadurch wirkt das Repository aufgeraeumt und bleibt auch bei Wachstum lesbar.
+          </p>
+          <ul class="check-list">
+            <li><strong>README.md</strong> erklaert Ziel, Start und Struktur.</li>
+            <li><strong>src/</strong> enthaelt den eigentlichen Quellcode.</li>
+            <li><strong>docs/</strong> sammelt lange Erklaerungen.</li>
+            <li><strong>assets/</strong> speichert Bilder, Diagramme und Previews.</li>
+            <li><strong>.github/</strong> enthaelt Workflows und Templates.</li>
+          </ul>
+          <a class="inline-link" href="./docs/01-repository-struktur.md" data-repo-path="docs/01-repository-struktur.md">Strukturkapitel oeffnen</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="befehle">
+      <div class="section-heading">
+        <p class="kicker">Git-Befehlskompass</p>
+        <h2>Die Befehle, die man wirklich staendig braucht.</h2>
+      </div>
+      <div class="command-grid">
+        <article class="command-card">
+          <div class="command-title">
+            <h3>Status pruefen</h3>
+            <button class="copy-button" type="button" data-copy="git status">Kopieren</button>
+          </div>
+          <pre><code>git status
+git diff
+git diff --staged</code></pre>
+        </article>
+        <article class="command-card">
+          <div class="command-title">
+            <h3>Commit schreiben</h3>
+            <button class="copy-button" type="button" data-copy='git add .&#10;git commit -m "Describe the change"'>Kopieren</button>
+          </div>
+          <pre><code>git add .
+git commit -m "Describe the change"</code></pre>
+        </article>
+        <article class="command-card">
+          <div class="command-title">
+            <h3>Branch nutzen</h3>
+            <button class="copy-button" type="button" data-copy="git switch -c feature/name">Kopieren</button>
+          </div>
+          <pre><code>git switch -c feature/name
+git switch main
+git merge feature/name</code></pre>
+        </article>
+        <article class="command-card">
+          <div class="command-title">
+            <h3>Mit GitHub verbinden</h3>
+            <button class="copy-button" type="button" data-copy="git push -u origin main">Kopieren</button>
+          </div>
+          <pre><code>git remote add origin URL
+git push -u origin main
+git pull</code></pre>
+        </article>
+      </div>
+      <div class="section-action">
+        <a class="button secondary" href="./docs/02-git-befehle.md" data-repo-path="docs/02-git-befehle.md">Alle Git-Befehle lesen</a>
+      </div>
+    </section>
+
+    <section class="section split" id="pages">
+      <div class="section-heading">
+        <p class="kicker">GitHub Pages</p>
+        <h2>Aus dem Repository wird eine Projektseite.</h2>
+      </div>
+      <div class="split-layout reverse">
+        <div class="text-panel">
+          <p>
+            Eine gute Pages-Seite ist die Schaufensterseite des Projekts. Sie zeigt kurz,
+            worum es geht, verlinkt die Dokumentation und macht die Struktur sichtbar.
+          </p>
+          <ol class="steps">
+            <li><code>index.html</code>, <code>styles.css</code> und Assets anlegen.</li>
+            <li>Workflow in <code>.github/workflows/</code> speichern.</li>
+            <li>Repository zu GitHub pushen.</li>
+            <li>In den Settings GitHub Pages aktivieren.</li>
+          </ol>
+          <a class="inline-link" href="./docs/05-github-pages.md" data-repo-path="docs/05-github-pages.md">Pages-Anleitung oeffnen</a>
+        </div>
+        <div class="diagram-panel">
+          <img src="./assets/pages-deploy.svg" alt="Grafik zum GitHub-Pages-Deployment">
+        </div>
+      </div>
+    </section>
+
+    <section class="section split">
+      <div class="section-heading">
+        <p class="kicker">Workflow</p>
+        <h2>Von der Idee bis zum veroeffentlichten Stand.</h2>
+      </div>
+      <div class="split-layout">
+        <div class="diagram-panel">
+          <img src="./assets/git-workflow.svg" alt="Grafik eines GitHub-Workflows mit Branch, Commit, Pull Request und Release">
+        </div>
+        <div class="text-panel">
+          <p>
+            Auch Einzelprojekte profitieren von einem kleinen Workflow. Branches halten
+            Experimente getrennt, Commits dokumentieren Fortschritt und Releases markieren
+            stabile Staende.
+          </p>
+          <ul class="check-list">
+            <li>Eine Aufgabe pro Branch.</li>
+            <li>Ein Gedanke pro Commit.</li>
+            <li>README und Docs gemeinsam mit dem Code aktualisieren.</li>
+            <li>Vor dem Push <code>git status</code> und <code>git diff --staged</code> pruefen.</li>
+          </ul>
+          <a class="inline-link" href="./docs/03-github-workflow.md" data-repo-path="docs/03-github-workflow.md">Workflow-Kapitel oeffnen</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="docs">
+      <div class="section-heading">
+        <p class="kicker">Nachschlagewerk</p>
+        <h2>Alle Kapitel fuer spaeter.</h2>
+      </div>
+      <div class="doc-grid">
+        <a class="doc-card" href="./docs/01-repository-struktur.md" data-repo-path="docs/01-repository-struktur.md">
+          <span>01</span>
+          <strong>Repository-Struktur</strong>
+          <small>Ordner, Root-Dateien und Projektarten.</small>
+        </a>
+        <a class="doc-card" href="./docs/02-git-befehle.md" data-repo-path="docs/02-git-befehle.md">
+          <span>02</span>
+          <strong>Git-Befehle</strong>
+          <small>Status, Commit, Branch, Merge, Rebase, Tags.</small>
+        </a>
+        <a class="doc-card" href="./docs/03-github-workflow.md" data-repo-path="docs/03-github-workflow.md">
+          <span>03</span>
+          <strong>GitHub-Workflow</strong>
+          <small>Issues, Branches, Pull Requests und Releases.</small>
+        </a>
+        <a class="doc-card" href="./docs/04-readme-und-dokumentation.md" data-repo-path="docs/04-readme-und-dokumentation.md">
+          <span>04</span>
+          <strong>README und Docs</strong>
+          <small>Praesentation, Startanleitung und Schreibstil.</small>
+        </a>
+        <a class="doc-card" href="./docs/05-github-pages.md" data-repo-path="docs/05-github-pages.md">
+          <span>05</span>
+          <strong>GitHub Pages</strong>
+          <small>Deployment, Actions, Pfade und Troubleshooting.</small>
+        </a>
+        <a class="doc-card" href="./docs/06-checklisten.md" data-repo-path="docs/06-checklisten.md">
+          <span>06</span>
+          <strong>Checklisten</strong>
+          <small>Vor Commit, Push, Release und Veroeffentlichung.</small>
+        </a>
+      </div>
+    </section>
+
+    <section class="section closing">
+      <div class="section-heading">
+        <p class="kicker">Vorlagen</p>
+        <h2>Direkt fuer neue Projekte verwenden.</h2>
+      </div>
+      <div class="template-links">
+        <a href="./templates/README-template.md" data-repo-path="templates/README-template.md">README-Template</a>
+        <a href="./templates/CONTRIBUTING-template.md" data-repo-path="templates/CONTRIBUTING-template.md">Contributing-Template</a>
+        <a href="./templates/PROJECT-STRUCTURE-template.md" data-repo-path="templates/PROJECT-STRUCTURE-template.md">Struktur-Template</a>
+        <a href="./.github/workflows/deploy-pages.yml" data-repo-path=".github/workflows/deploy-pages.yml">Pages-Workflow</a>
+        <a href="./REPO_METADATA.md" data-repo-path="REPO_METADATA.md">Repo-Metadaten</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-shell">
+      <span>GitHub Projektstruktur Leitfaden</span>
+      <span>Gebaut als persoenliches Nachschlagewerk fuer saubere Repositories.</span>
+    </div>
+  </footer>
+</body>
+</html>
