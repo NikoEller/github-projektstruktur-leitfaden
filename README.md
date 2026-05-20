@@ -8,6 +8,8 @@ Ein ausfuehrliches deutschsprachiges Nachschlagewerk, mit dem ein Programmierpro
 
 Viele Projekte funktionieren technisch, wirken auf GitHub aber unaufgeraeumt. Dieses Repository ist als persoenliche Vorlage gedacht: Wenn ein neues Projekt entsteht, kann man hier nachschauen, welche Dateien wichtig sind, welche Git-Befehle man braucht und wie eine GitHub-Pages-Seite daraus wird.
 
+Meine eigene Grundregel: Ein fremder Besucher soll nach ungefaehr einer Minute wissen, was das Projekt macht, wie man es startet und wo die wichtigsten Dateien liegen.
+
 Der Leitfaden beantwortet besonders diese Fragen:
 
 - Wie sieht eine klare Ordnerstruktur fuer ein Programmierprojekt aus?
