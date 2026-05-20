@@ -162,6 +162,7 @@ Pruefen:
 - Liegt sie im richtigen Ordner?
 - Ist der richtige Branch ausgewaehlt?
 - Ist das Deployment in **Actions** erfolgreich?
+- Wurde die URL mit dem Repository-Namen am Ende geoeffnet?
 
 ### CSS wird nicht geladen
 
@@ -211,4 +212,3 @@ Die Pages-Seite muss nicht alles erklaeren. Sie soll neugierig machen und Orient
 - [ ] Deployment ist erfolgreich.
 - [ ] Mobile Ansicht ist lesbar.
 - [ ] README verlinkt auf die Live-Seite.
-
