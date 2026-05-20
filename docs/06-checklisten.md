@@ -30,6 +30,7 @@ Checklisten verhindern, dass wichtige Kleinigkeiten vergessen werden.
 - [ ] README-Links funktionieren
 - [ ] Branch ist aktuell genug
 - [ ] `git log --oneline` sieht verstaendlich aus
+- [ ] Der letzte Commit enthaelt keine halbfertigen Notizen
 - [ ] Remote ist korrekt
 
 ## README
@@ -81,4 +82,3 @@ Checklisten verhindern, dass wichtige Kleinigkeiten vergessen werden.
 - [ ] Offene Issues durchgehen
 - [ ] Roadmap anpassen
 - [ ] README auf tote Links pruefen
-
