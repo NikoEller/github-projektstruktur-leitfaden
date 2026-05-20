@@ -461,6 +461,22 @@ Datei verschieben:
 git mv old-name.md new-name.md
 ```
 
+## Arbeitsverzeichnis aufraeumen
+
+Unversionierte Dateien anzeigen, die Git entfernen wuerde:
+
+```bash
+git clean -n
+```
+
+Unversionierte Dateien wirklich entfernen:
+
+```bash
+git clean -f
+```
+
+Vorsicht: `git clean -f` loescht Dateien, die noch nicht von Git verfolgt werden. Deshalb zuerst immer `git clean -n` ausfuehren.
+
 ## Konflikte loesen
 
 Konflikte entstehen, wenn Git Aenderungen nicht automatisch zusammenfuehren kann.
