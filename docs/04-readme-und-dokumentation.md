@@ -69,6 +69,8 @@ Eine kleine Web-App, mit der taegliche Gewohnheiten erfasst, visualisiert und al
 
 Ein Bild macht ein Projekt sofort greifbarer. Bei Tools kann das ein Terminal-Screenshot sein, bei Webseiten ein UI-Screenshot, bei Lernprojekten eine Struktur-Grafik.
 
+Praktische Regel fuer spaeter: Wenn sich die Oberflaeche sichtbar aendert, sollte der Screenshot im selben Commit oder spaetestens im naechsten kleinen Commit aktualisiert werden.
+
 Empfohlene Orte:
 
 ```text
@@ -217,4 +219,3 @@ Vermeide:
 - [ ] Gibt es Hinweise zu Tests oder Entwicklung?
 - [ ] Ist die Lizenz genannt?
 - [ ] Funktionieren alle Links?
-
