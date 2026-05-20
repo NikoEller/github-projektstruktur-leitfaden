@@ -142,6 +142,21 @@ GitHub-spezifische Dateien sollten in `.github/` liegen:
 `-- PULL_REQUEST_TEMPLATE.md
 ```
 
+## Meine Standardstruktur fuer kleine Projekte
+
+Wenn ich unsicher bin, starte ich lieber mit dieser kleinen Struktur und erweitere erst spaeter:
+
+```text
+.
+|-- README.md
+|-- .gitignore
+|-- src/
+|-- docs/
+`-- assets/
+```
+
+Das reicht fuer viele Lernprojekte, kleine Webseiten und erste Prototypen. `tests/`, `.github/` und `examples/` kommen dazu, sobald das Projekt wirklich davon profitiert.
+
 ## Struktur nach Projekttyp
 
 ### Statische Website
@@ -253,4 +268,3 @@ Ein professionelles Repository hat meistens:
 - [ ] Gibt es keine geheimen Dateien im Repo?
 - [ ] Gibt es eine Grafik oder einen Screenshot?
 - [ ] Ist erklaert, wie man das Projekt startet?
-
