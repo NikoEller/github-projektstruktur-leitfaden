@@ -512,6 +512,13 @@ pre {
   gap: 12px;
 }
 
+.closing-note {
+  max-width: 760px;
+  margin: 0 0 18px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
 .template-links a {
   display: inline-flex;
   align-items: center;
@@ -610,4 +617,3 @@ pre {
     flex-direction: column;
   }
 }
-
