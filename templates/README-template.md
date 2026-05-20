@@ -35,6 +35,14 @@ Oder bei einer statischen Seite:
 index.html im Browser oeffnen.
 ```
 
+## Live Demo
+
+Falls GitHub Pages aktiv ist:
+
+```text
+https://USERNAME.github.io/REPOSITORY/
+```
+
 ## Projektstruktur
 
 ```text
@@ -71,4 +79,3 @@ git push -u origin feature/mein-feature
 ## Lizenz
 
 Dieses Projekt steht unter der MIT-Lizenz. Details stehen in [LICENSE](./LICENSE).
-
